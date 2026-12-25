@@ -24,7 +24,7 @@ The right regime is picked automatically: the iterator is looked up with `getatt
 
 !!! info "What CI checks"
 
-    The main matrix runs Python 3.10–3.14 against the FastAPI version from the lock file (`0.156`). Separate jobs on Python 3.13 check the minimum supported version (`0.95`), the last pre-refactor one (`0.136`), the first supported router-tree release (`0.137.2`) and the latest one. Besides pushes and PRs, CI also runs weekly.
+    The main matrix runs Python 3.10–3.15 against the FastAPI version from the lock file (`0.156`). Separate jobs on Python 3.13 check the minimum supported version (`0.95`), the last pre-refactor one (`0.136`), the first supported router-tree release (`0.137.2`) and the latest one. Besides pushes and PRs, CI also runs weekly.
 
 ## Path-based versioning only
 

@@ -98,7 +98,7 @@ The result: `/v1/only-v1` responds while `/v2/only-v1` is a 404; `/all-versions`
 - **Honest per-version docs** — every version's OpenAPI schema is regenerated after inheritance, so Swagger never drifts from what is actually served.
 - **HTTP and WebSocket** — `APIRoute` and `APIWebSocketRoute` are versioned with identical semantics, and shadowing is kind-aware.
 - **Several independent APIs** — public and private APIs in one application version separately, one middleware per aggregating app.
-- **Nothing but FastAPI** — a single runtime dependency, fully typed (`py.typed`), tested against FastAPI 0.95 through the latest on Python 3.10–3.14.
+- **Nothing but FastAPI** — a single runtime dependency, fully typed (`py.typed`), tested against FastAPI 0.95 through the latest on Python 3.10–3.15.
 
 ## Documentation
 
