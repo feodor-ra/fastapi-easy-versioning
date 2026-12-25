@@ -46,9 +46,9 @@ dev = [
     {include-group = "docs"},
 ]
 lint = [
-    "pre-commit~=4.6.0",
+    "pre-commit~=4.6.2",
     "ruff~=0.17.8",
-    "ty~=0.0.90",
+    "ty~=1.5.0",
 ]
 examples = [
     "fastapi[standard]",
