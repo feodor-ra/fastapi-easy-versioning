@@ -15,6 +15,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Python 3.15 support. The supported range is 3.10–3.15.
 
+### Changed
+
+- Package metadata follows PEP 639: `License-Expression: MIT` replaces the deprecated
+  license classifier, and `LICENSE` ships inside the wheel (`dist-info/licenses/`).
+
 ## [0.5.0] — 2026-10-21
 
 ### Added
