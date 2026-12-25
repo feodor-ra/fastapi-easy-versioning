@@ -15,7 +15,7 @@ The example code is on [GitHub](https://github.com/feodor-ra/fastapi-easy-versio
     ```
 
     ```bash
-    uvx --python=3.14 --from="fastapi[standard]" --with="fastapi-easy-versioning" fastapi dev fastapi-easy-versioning/examples/simple_versioning.py
+    uvx --python=3.15 --from="fastapi[standard]" --with="fastapi-easy-versioning" fastapi dev fastapi-easy-versioning/examples/simple_versioning.py
     ```
 
 The example contains the following code:

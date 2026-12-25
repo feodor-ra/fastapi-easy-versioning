@@ -15,7 +15,7 @@ title: Версионирование нескольких API
     ```
 
     ```bash
-    uvx --python=3.14 --from="fastapi[standard]" --with="fastapi-easy-versioning" fastapi dev fastapi-easy-versioning/examples/multiple_versioning.py
+    uvx --python=3.15 --from="fastapi[standard]" --with="fastapi-easy-versioning" fastapi dev fastapi-easy-versioning/examples/multiple_versioning.py
     ```
 
 Пример содержит следующий код:

@@ -15,7 +15,7 @@ title: Простое версионирование
     ```
 
     ```bash
-    uvx --python=3.14 --from="fastapi[standard]" --with="fastapi-easy-versioning" fastapi dev fastapi-easy-versioning/examples/simple_versioning.py
+    uvx --python=3.15 --from="fastapi[standard]" --with="fastapi-easy-versioning" fastapi dev fastapi-easy-versioning/examples/simple_versioning.py
     ```
 
 Пример содержит следующий код:
